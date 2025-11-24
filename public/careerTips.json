@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Update Your Resume",
+    "desc": "Keep your resume updated and tailored for each job.",
+    "img": "https://images.pexels.com/photos/3183171/pexels-photo-3183171.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "longDesc": "A strong resume highlights your skills, achievements, and relevant experience. Keep it updated regularly and customize it based on the job you're applying for. Use clear formatting, powerful action verbs, and quantify achievements when possible."
+  },
+  {
+    "id": 2,
+    "title": "Network Professionally",
+    "desc": "Connect with professionals in your industry.",
+    "img": "https://images.pexels.com/photos/3184293/pexels-photo-3184293.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "longDesc": "Networking opens doors to opportunities that you may not find elsewhere. Attend industry events, stay active on LinkedIn, and build genuine relationships with professionals in your field."
+  },
+  {
+    "id": 3,
+    "title": "Skill Development",
+    "desc": "Learn relevant skills via courses and workshops.",
+    "img": "https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "longDesc": "Upskilling is essential to stay ahead in a competitive job market. Take courses, attend workshops, and practice your skills regularly. Consistent learning boosts your confidence and employability."
+  },
+  {
+    "id": 4,
+    "title": "Interview Preparation",
+    "desc": "Research companies and practice interviews.",
+    "img": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "longDesc": "Interview success depends on your preparation. Research the company, understand the job role, practice common interview questions, and work on your communication skills."
+  },
+  {
+    "id": 5,
+    "title": "Stay Positive",
+    "desc": "Maintain optimism and persistence in job search.",
+    "img": "https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "longDesc": "Job hunting can be stressful, but staying positive helps you stay motivated. Keep applying, track progress, and maintain a healthy routine during your job search."
+  },
+  {
+    "id": 6,
+    "title": "Set Career Goals",
+    "desc": "Define clear career objectives and track your progress.",
+    "img": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "longDesc": "Setting clear goals gives you direction and purpose. Break your long-term goals into smaller milestones and track your achievements regularly."
+  }
+]

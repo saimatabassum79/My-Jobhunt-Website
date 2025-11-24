@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Construction",
+    "slug": "construction",
+    "positions": 2
+  },
+  {
+    "id": 2,
+    "name": "Coordinator",
+    "slug": "coordinator",
+    "positions": 1
+  },
+  {
+    "id": 3,
+    "name": "Employer",
+    "slug": "employer",
+    "positions": 4
+  },
+  {
+    "id": 4,
+    "name": "Financial Career",
+    "slug": "financial-career",
+    "positions": 1
+  },
+  {
+    "id": 5,
+    "name": "Information Technology",
+    "slug": "information-technology",
+    "positions": 4
+  },
+  {
+    "id": 6,
+    "name": "Marketing",
+    "slug": "marketing",
+    "positions": 3
+  },
+  {
+    "id": 7,
+    "name": "Quality Check",
+    "slug": "quality-check",
+    "positions": 1
+  },
+  {
+    "id": 8,
+    "name": "Real Estate",
+    "slug": "real-estate",
+    "positions": 1
+  }
+]
+
