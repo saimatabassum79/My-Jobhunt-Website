@@ -4,7 +4,7 @@ export default function AuthPage() {
   const [isLogin, setIsLogin] = useState(true);
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100 px-4">
+    <div className="min-h-screen mt-10 flex items-center justify-center bg-gray-100 px-4">
       <div className="bg-white shadow-2xl rounded-2xl max-w-4xl w-full grid md:grid-cols-2 overflow-hidden">
         
         {/* Left Image / Illustration */}

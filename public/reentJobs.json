@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "TechCorp",
+    "location": "Dhaka, Bangladesh",
+    "type": "Full-time",
+    "posted": "2 days ago",
+    "logo": "https://images.pexels.com/photos/5245952/pexels-photo-5245952.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+    "id": 2,
+    "title": "UI/UX Designer",
+    "company": "Designify",
+    "location": "Chittagong, Bangladesh",
+    "type": "Remote",
+    "posted": "1 week ago",
+    "logo": "https://images.pexels.com/photos/3184358/pexels-photo-3184358.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+    "id": 3,
+    "title": "Backend Developer",
+    "company": "CodeLabs",
+    "location": "Dhaka, Bangladesh",
+    "type": "Full-time",
+    "posted": "3 days ago",
+    "logo": "https://images.pexels.com/photos/3861955/pexels-photo-3861955.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+    "id": 4,
+    "title": "Digital Marketer",
+    "company": "MarketPros",
+    "location": "Sylhet, Bangladesh",
+    "type": "Part-time",
+    "posted": "5 days ago",
+    "logo": "https://images.pexels.com/photos/3184309/pexels-photo-3184309.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+    "id": 5,
+    "title": "Full Stack Developer",
+    "company": "Innovatech",
+    "location": "Khulna, Bangladesh",
+    "type": "Full-time",
+    "posted": "1 day ago",
+    "logo": "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+    "id": 6,
+    "title": "Product Manager",
+    "company": "Visionary Labs",
+    "location": "Dhaka, Bangladesh",
+    "type": "Full-time",
+    "posted": "4 days ago",
+    "logo": "https://images.pexels.com/photos/3184310/pexels-photo-3184310.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+    "id": 7,
+    "title": "Data Scientist",
+    "company": "Data Insights Ltd.",
+    "location": "Dhaka, Bangladesh",
+    "type": "Remote",
+    "posted": "3 days ago",
+    "logo": "https://images.pexels.com/photos/1181355/pexels-photo-1181355.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  {
+    "id": 8,
+    "title": "Marketing Executive",
+    "company": "MarketGuru",
+    "location": "Chittagong, Bangladesh",
+    "type": "Part-time",
+    "posted": "2 days ago",
+    "logo": "https://images.pexels.com/photos/3184308/pexels-photo-3184308.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  }
+]

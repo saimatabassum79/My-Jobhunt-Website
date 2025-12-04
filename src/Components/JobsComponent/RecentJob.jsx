@@ -1,79 +1,7 @@
-import React from "react";
+import React from "react"; 
+import recentJobs from '../../../public/reentJobs.json'
+import { Link } from "react-router";
 
-const recentJobs = [
-  {
-    id: 1,
-    title: "Frontend Developer",
-    company: "TechCorp",
-    location: "Dhaka, Bangladesh",
-    type: "Full-time",
-    posted: "2 days ago",
-    logo: "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=80",
-  },
-  {
-    id: 2,
-    title: "UI/UX Designer",
-    company: "Designify",
-    location: "Chittagong, Bangladesh",
-    type: "Remote",
-    posted: "1 week ago",
-    logo: "https://images.pexels.com/photos/3184293/pexels-photo-3184293.jpeg?auto=compress&cs=tinysrgb&w=80",
-  },
-  {
-    id: 3,
-    title: "Backend Developer",
-    company: "CodeLabs",
-    location: "Dhaka, Bangladesh",
-    type: "Full-time",
-    posted: "3 days ago",
-    logo: "https://images.pexels.com/photos/3183171/pexels-photo-3183171.jpeg?auto=compress&cs=tinysrgb&w=80",
-  },
-  {
-    id: 4,
-    title: "Digital Marketer",
-    company: "MarketPros",
-    location: "Sylhet, Bangladesh",
-    type: "Part-time",
-    posted: "5 days ago",
-    logo: "https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=80",
-  },
-  {
-    id: 5,
-    title: "Full Stack Developer",
-    company: "Innovatech",
-    location: "Khulna, Bangladesh",
-    type: "Full-time",
-    posted: "1 day ago",
-    logo: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=80",
-  },
-  {
-    id: 6,
-    title: "Product Manager",
-    company: "Visionary Labs",
-    location: "Dhaka, Bangladesh",
-    type: "Full-time",
-    posted: "4 days ago",
-    logo: "https://images.pexels.com/photos/3184300/pexels-photo-3184300.jpeg?auto=compress&cs=tinysrgb&w=80",
-  },
-  {
-    id: 7,
-    title: "Data Scientist",
-    company: "Data Insights Ltd.",
-    location: "Dhaka, Bangladesh",
-    type: "Remote",
-    posted: "3 days ago",
-    logo: "https://images.pexels.com/photos/3184295/pexels-photo-3184295.jpeg?auto=compress&cs=tinysrgb&w=80",
-  },
-  {
-    id: 8,
-    title: "Marketing Executive",
-    company: "MarketGuru",
-    location: "Chittagong, Bangladesh",
-    type: "Part-time",
-    posted: "2 days ago",
-    logo: "https://images.pexels.com/photos/3184307/pexels-photo-3184307.jpeg?auto=compress&cs=tinysrgb&w=80",
-  },
-];
 
 const RecentJobsRow = () => {
   return (
@@ -109,9 +37,9 @@ const RecentJobsRow = () => {
                   {job.type}
                 </span>
                 <p className="text-gray-400 text-sm">Posted: {job.posted}</p>
-                <button className="mt-3 sm:mt-2 bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 transition">
+                <Link to={`/apply-job/${job.id}`}><button className="mt-3 cursor-pointer sm:mt-2 bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 transition">
                   Apply Now
-                </button>
+                </button></Link>
               </div>
             </div>
           ))}
