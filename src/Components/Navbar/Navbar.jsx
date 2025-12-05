@@ -6,15 +6,15 @@ import { FiHeart } from "react-icons/fi";
 export default function Navbar() {
   const [open, setOpen] = useState(false);
 
-  // Redux থেকে saved jobs state
+  
   const savedJobs = useSelector((state) => state.savedJobs.items);
 
   return (
-    <nav className="w-full fixed top-0 z-50 bg-gradient-to-r from-purple-600 to-indigo-600 shadow-lg">
+    <nav className="w-full fixed top-0 z-50 bg-indigo-600 shadow-lg">
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         {/* Logo */}
         <Link to="/"><div className="flex items-center gap-3 text-2xl font-extrabold text-white">
-          <span className="bg-white text-purple-600 px-2 py-1 rounded-md shadow-md">JobHunt</span>
+          <span className="bg-white text-indigo-600 px-2 py-1 rounded-md shadow-md">JobHunt</span>
         </div></Link>
 
         {/* Desktop Menu */}
@@ -43,11 +43,17 @@ export default function Navbar() {
               className={({ isActive }) => isActive ? 'text-yellow-300 underline underline-offset-4' : 'text-white hover:text-yellow-300 transition'}
             >About</NavLink>
           </li>
+          <li>
+            <NavLink
+              to="/contact"
+              className={({ isActive }) => isActive ? 'text-yellow-300 underline underline-offset-4' : 'text-white hover:text-yellow-300 transition'}
+            >Contact</NavLink>
+          </li>
         </ul>
 
-        {/* Right Side Buttons */}
+        
         <div className="hidden md:flex items-center gap-4">
-          {/* Saved Jobs Heart Icon */}
+         
           <Link to="/saved-jobs" className="relative">
             <FiHeart size={24} className="text-white cursor-pointer hover:text-yellow-300 transition" />
             {savedJobs.length > 0 && (
@@ -87,9 +93,15 @@ export default function Navbar() {
             <li>
               <NavLink to="/about" className={({ isActive }) => isActive ? 'text-yellow-300 underline underline-offset-4' : 'text-white hover:text-yellow-300 transition'}>About</NavLink>
             </li>
+             <li>
+            <NavLink
+              to="/contact"
+              className={({ isActive }) => isActive ? 'text-yellow-300 underline underline-offset-4' : 'text-white hover:text-yellow-300 transition'}
+            >Contact</NavLink>
+          </li>
           </ul>
 
-          {/* Mobile Saved Jobs + Login */}
+          
           <div className="flex flex-col gap-4 mt-4">
             <Link to="/saved-jobs" className="flex items-center justify-center gap-2 bg-red-600 text-white py-2 rounded-xl hover:bg-red-700 transition">
               <FiHeart size={20} />

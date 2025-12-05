@@ -35,8 +35,8 @@ const steps = [
 
 const HowItWorks = () => {
   return (
-    <section className="bg-gray-50 py-16 px-4 sm:px-6 lg:px-20">
-      <div className="max-w-7xl mx-auto text-center mb-12">
+    <section className="bg-gray-50 py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-20">
+      <div className=" text-center mb-12">
         <h2 className="text-3xl font-bold text-gray-800">How It Works</h2>
         <p className="text-gray-600 mt-2">
           Follow these simple steps to land your dream job easily.

@@ -16,6 +16,8 @@ import AuthPage from './Components/Login/Login';
 import ApplyPage from './Components/ApplyNow/ApplyNow';
 import SavedJobsPage from './Components/SaveJobPage/SaveJobPage';
 import ApplyNow from './Components/JObApply/JobApplyPage';
+import CompanyDetails from './Components/Companies/CompanyDetails/CompanyDetails';
+import ContactPage from './Components/Contact/Contact';
 
 const router = createBrowserRouter([
   {
@@ -25,8 +27,10 @@ const router = createBrowserRouter([
       { index: true, Component: Home },
       { path: "/jobs", Component: Jobs },
       { path: "/about", Component: AboutPage },
+      { path: "/contact", Component: ContactPage },
       { path: "/login", Component: AuthPage },
       { path: "/apply/:id", Component: ApplyPage },
+      { path: "/company/:id", Component: CompanyDetails },
       { path: "/apply-job/:id", Component:  ApplyNow},
       { path:"/saved-jobs", Component:SavedJobsPage},
       { path: "/companies", Component: CompaniesPage },

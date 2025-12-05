@@ -5,8 +5,9 @@ import ResumeBanner from '../HomeComponents/ResumeBanner';
 import CompaniesHelped from '../HomeComponents/Helped';
 import CareerTips from '../HomeComponents/CareerTips';
 import HowItWorks from '../HomeComponents/HowItWorks';
-import EnhancedCompanyJobs from '../Companies/CompaniesComponent/CompanyCategories';
 import PopularCompanies from '../Companies/CompaniesComponent/PopularCompanies';
+
+
 
 const Home = () => {
     return (
@@ -14,7 +15,7 @@ const Home = () => {
             <Hero></Hero>
           
             <FeaturedJobs></FeaturedJobs>
-             <PopularCompanies></PopularCompanies>
+            <PopularCompanies></PopularCompanies>
             <ResumeBanner></ResumeBanner>
             <CompaniesHelped></CompaniesHelped>
             <CareerTips></CareerTips>

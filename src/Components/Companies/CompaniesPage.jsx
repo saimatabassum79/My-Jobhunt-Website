@@ -2,6 +2,8 @@ import React from 'react';
 import PopularCompanies from './CompaniesComponent/PopularCompanies';
 import CompanyCategories from './CompaniesComponent/CompanyCategories';
 import Newsletter from './CompaniesComponent/NewsLetter';
+import CTASection from './CompaniesComponent/CTA';
+import ReviewsSection from './CompaniesComponent/Reviews';
 
 const CompaniesPage = () => {
     return (
@@ -38,6 +40,8 @@ const CompaniesPage = () => {
       </section>
     
       <CompanyCategories></CompanyCategories>
+      <CTASection></CTASection>
+      <ReviewsSection></ReviewsSection>
        <Newsletter></Newsletter>
         </div>
     );

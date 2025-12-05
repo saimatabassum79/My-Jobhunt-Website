@@ -1,0 +1,50 @@
+[
+{
+"id": 1,
+"name": "TechNova Solutions",
+"categorySlug": "it",
+"employees": "120+ Employees",
+"location": "Dhaka",
+"logo": "https://images.pexels.com/photos/3184293/pexels-photo-3184293.jpeg?auto=compress&cs=tinysrgb&w=300](https://images.pexels.com/photos/3184293/pexels-photo-3184293.jpeg?auto=compress&cs=tinysrgb&w=300)"
+},
+{
+"id": 2,
+"name": "BuildX",
+"categorySlug": "construction",
+"employees": "300+ Employees",
+"location": "Chittagong",
+"logo": "https://images.pexels.com/photos/3184310/pexels-photo-3184310.jpeg?auto=compress&cs=tinysrgb&w=300](https://images.pexels.com/photos/3184310/pexels-photo-3184310.jpeg?auto=compress&cs=tinysrgb&w=300)"
+},
+{
+"id": 3,
+"name": "MarketPro",
+"categorySlug": "marketing",
+"employees": "80+ Employees",
+"location": "Dhaka",
+"logo": "https://images.pexels.com/photos/3184313/pexels-photo-3184313.jpeg?auto=compress&cs=tinysrgb&w=300](https://images.pexels.com/photos/3184313/pexels-photo-3184313.jpeg?auto=compress&cs=tinysrgb&w=300)"
+},
+{
+"id": 4,
+"name": "Rtan Jewels",
+"categorySlug": "marketing",
+"employees": "60+ Employees",
+"location": "Rajshahi",
+"logo": "https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=300](https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=300)"
+},
+{
+"id": 5,
+"name": "Narine Stewardship Council",
+"categorySlug": "finance",
+"employees": "45+ Employees",
+"location": "Dhaka",
+"logo": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=300](https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=300)"
+},
+{
+"id": 6,
+"name": "Local Telecom Services",
+"categorySlug": "it",
+"employees": "200+ Employees",
+"location": "Sylhet",
+"logo": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=300](https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=300)"
+}
+]
