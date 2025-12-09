@@ -21,7 +21,7 @@ export default function SavedJobsPage() {
   }
 
   return (
-    <div className="min-h-screen mt-20 bg-gray-50 py-12 px-4 sm:px-6 lg:px-20">
+    <div className="min-h-screen mt-17 bg-gray-50 py-12 px-4 sm:px-6 lg:px-20">
       <div className="max-w-7xl mx-auto">
         <div className="flex justify-between items-center mb-8">
           <h1 className="text-4xl font-bold text-gray-800">Saved Jobs</h1>

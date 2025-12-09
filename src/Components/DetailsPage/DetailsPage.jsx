@@ -22,7 +22,7 @@ export default function JobDetails() {
         );
 
     return (
-        <div className="max-w-7xl mx-auto p-6 mt-24 grid md:grid-cols-3 gap-10">
+        <div className="max-w-7xl  mx-auto p-6 mt-18 grid md:grid-cols-3 gap-10">
 
             {/* LEFT SECTION */}
             <div className="md:col-span-2 space-y-10">

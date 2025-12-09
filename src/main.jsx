@@ -19,6 +19,9 @@ import ApplyNow from './Components/JObApply/JobApplyPage';
 import CompanyDetails from './Components/Companies/CompanyDetails/CompanyDetails';
 import ContactPage from './Components/Contact/Contact';
 
+// Dark Mode Context Import
+import { ThemeProvider } from './Components/Context/ThemeContext';
+
 const router = createBrowserRouter([
   {
     path: "/",
@@ -44,6 +47,8 @@ const root = document.getElementById("root");
 
 ReactDOM.createRoot(root).render(
   <Provider store={store}>
-    <RouterProvider router={router} />
+    <ThemeProvider>  {/* ✅ Dark Mode Context Wrap */}
+      <RouterProvider router={router} />
+    </ThemeProvider>
   </Provider>
 );

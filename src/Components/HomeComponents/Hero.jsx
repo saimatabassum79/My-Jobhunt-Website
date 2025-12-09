@@ -1,7 +1,10 @@
 import React from "react";
 import hero from '../../assets/pexels-thirdman-7180968.jpg'
+import { useTheme } from '../../Components/Context/ThemeContext'; // Path adjust করো
 
 const Hero = () => {
+  const { darkMode, toggleDarkMode } = useTheme();
+
   return (
     <section className="relative w-full h-screen overflow-hidden">
       {/* Background Image */}
@@ -24,17 +27,18 @@ const Hero = () => {
           Search thousands of jobs, connect with top companies, and take the first step towards your dream career today.
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center">
+        <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center mb-4">
           <input
             type="text"
             placeholder="Job title or keyword"
-            className="px-4 text-white
-             py-3 rounded-lg w-full border border-indigo-400 sm:w-64 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+            className="px-4 text-white py-3 rounded-lg w-full border border-indigo-400 sm:w-64 focus:outline-none focus:ring-2 focus:ring-indigo-400"
           />
           <button className="bg-indigo-600 text-white px-6 py-3 rounded-lg shadow-lg hover:bg-indigo-500 transition w-full sm:w-auto">
             Search Jobs
           </button>
         </div>
+
+       
       </div>
     </section>
   );
