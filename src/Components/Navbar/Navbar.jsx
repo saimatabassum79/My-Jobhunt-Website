@@ -79,7 +79,7 @@ export default function Navbar() {
 
       {/* Mobile Dropdown */}
       {open && (
-        <div className="md:hidden bg-gradient-to-r from-purple-600 to-indigo-600 shadow-lg p-6 space-y-5">
+        <div className="md:hidden bg-gradient-to-t from-purple-500 to-indigo-600 shadow-lg p-6 space-y-5">
           <ul className="flex flex-col gap-6 font-medium">
             <li>
               <NavLink to="/" className={({ isActive }) => isActive ? 'text-yellow-300 underline underline-offset-4' : 'text-white hover:text-yellow-300 transition'}>Home</NavLink>

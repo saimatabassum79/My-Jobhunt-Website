@@ -22,10 +22,10 @@ return ( <section className='py-16 bg-white '> <div className='max-w-7xl px-10 m
         <Link
           to={`/jobs/category/${category.slug}`}
           key={category.id}
-          className='p-6 border border-gray-300 rounded-lg hover:shadow-lg transition cursor-pointer block'
+          className='lg:p-6 p-4 border border-gray-300 rounded-lg hover:shadow-lg transition cursor-pointer block'
         >
           {category.icon}
-          <h3 className='text-lg font-semibold'>{category.name}</h3>
+          <h3 className='text-lg font-semibold '>{category.name}</h3>
           <p className='text-red-500 text-sm'>
             {category.positions} open position{category.positions > 1 ? 's' : ''}
           </p>
